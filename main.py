@@ -102,7 +102,6 @@ async def extract_data(request: ExtractionRequest) -> Dict[str, Any]:
     try:
         # Construct the extraction prompt dynamically
         prompt = (
-            "You are an expert data extraction assistant. Given a text transcript and a list of fields to extract "
             "with their descriptions, you must extract the requested information exactly as described.\\n\\n"
             "Return ONLY a valid JSON object matching the requested fields perfectly. "
             "Do not include any markdown formatting like ```json, just the raw JSON object string.\\n\\n"
